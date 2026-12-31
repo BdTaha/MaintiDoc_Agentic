@@ -1,0 +1,56 @@
+:root { --ink:#12343a; --soft:#4d6a6f; --teal:#1f7a78; --red:#d8432f; --green:#23935a; --level:0; font:16px/1.45 "Segoe UI",system-ui,sans-serif; color:var(--ink); }
+* { box-sizing:border-box; }
+[hidden] { display:none !important; }
+body { margin:0; background:#dcebea; }
+main { position:relative; display:flex; flex-direction:column; height:100vh; height:100dvh; overflow:hidden; background:linear-gradient(#dcebea,#a9cfcd 62%); }
+a { color:inherit; }
+:focus-visible { outline:3px solid var(--teal); outline-offset:3px; }
+
+header { position:absolute; z-index:2; top:14px; left:0; right:0; display:flex; gap:9px; align-items:center; justify-content:center; font-weight:600; }
+header i { width:9px; height:9px; border-radius:50%; background:#8aa3a6; }
+header time { min-width:3em; color:var(--soft); font-weight:400; font-variant-numeric:tabular-nums; }
+[data-state=listening] header i, [data-state=hearing] header i { background:var(--green); }
+[data-state=thinking] header i, [data-state=transcribing] header i { background:#c97f12; animation:blink 1s ease-in-out infinite alternate; }
+[data-muted=true][data-state=listening] header i { background:var(--red); }
+[data-state=speaking] header i { background:var(--teal); }
+@keyframes blink { to { opacity:.25; } }
+
+/* The light behind the assistant grows with the voice: the caller's or its own. */
+.stage { position:relative; flex:1; min-height:0; padding-top:52px; }
+.stage::before { content:""; position:absolute; left:50%; top:54%; width:min(88vw,62vh); aspect-ratio:1; border-radius:50%; background:#f3faf9; opacity:.55; transform:translate(-50%,-50%) scale(calc(.94 + var(--level) * .16)); transition:transform .12s linear; }
+#avatar { position:relative; display:block; width:100%; height:100%; }
+
+.panel { position:relative; display:flex; flex-direction:column; align-items:center; gap:14px; padding:20px 24px max(12px,env(safe-area-inset-bottom)); background:#fff; border-radius:26px 26px 0 0; text-align:center; }
+.words { display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px; width:100%; height:clamp(128px,25vh,210px); }
+#caption { margin:0; max-width:36ch; max-height:100%; overflow-y:auto; font-size:1.18rem; overflow-wrap:anywhere; text-wrap:balance; }
+/* What was understood: large while the answer is being prepared, then one line above it. */
+#heard { flex:none; max-width:100%; padding:2px 10px; border:0; border-radius:8px; background:none; color:var(--soft); font:inherit; font-size:.9rem; cursor:pointer; overflow:hidden; white-space:nowrap; text-overflow:ellipsis; }
+#heard:hover { background:#edf5f4; }
+[data-state=thinking] #heard { max-width:34ch; max-height:100%; overflow-y:auto; white-space:normal; overflow-wrap:anywhere; font-size:1.18rem; color:var(--ink); }
+[data-state=thinking] #caption:empty { display:none; }
+#editor { display:flex; flex-direction:column; align-items:center; gap:10px; width:100%; max-width:420px; }
+#editor textarea { width:100%; padding:10px 14px; resize:none; border:2px solid var(--teal); border-radius:14px; background:#f6fbfa; color:var(--ink); font:inherit; font-size:1.1rem; }
+[data-state=editing] #heard, [data-state=editing] #caption, [data-state=editing] #source { display:none; }
+#source { flex:none; max-width:100%; overflow:hidden; white-space:nowrap; text-overflow:ellipsis; font-size:.88rem; color:var(--teal); }
+#browser, #send { min-height:44px; padding:0 20px; border:0; border-radius:22px; background:var(--teal); color:#fff; font:inherit; font-weight:600; cursor:pointer; }
+.buttons { display:flex; align-items:center; justify-content:center; gap:28px; }
+.side { flex:none; display:grid; place-items:center; width:52px; height:52px; border:0; border-radius:50%; background:#e6f0ef; cursor:pointer; transition:background .2s,opacity .2s; }
+.side:hover { background:#d6e7e5; }
+.side svg { width:25px; fill:var(--ink); }
+.side:disabled { opacity:.35; cursor:default; }
+.slash { display:none; stroke:#fff; stroke-width:2.4; stroke-linecap:round; }
+#mute[aria-pressed=true] { background:var(--ink); }
+#mute[aria-pressed=true] svg { fill:#fff; }
+#mute[aria-pressed=true] .slash { display:block; stroke:#ff8d7d; }
+[data-view=ended] .side { display:none; }
+#phone { flex:none; display:grid; place-items:center; width:72px; height:72px; border:0; border-radius:50%; background:var(--red); cursor:pointer; transition:background .2s,transform .1s; }
+#phone:hover { filter:brightness(1.08); }
+#phone:active { transform:scale(.94); }
+#phone svg { width:34px; fill:#fff; transform:rotate(135deg); transition:transform .25s; }
+[data-view=ended] #phone { background:var(--green); }
+[data-view=ended] #phone svg { transform:none; }
+.credit { margin:0; font-size:.7rem; color:var(--soft); }
+
+@media (max-height:640px) { #caption { font-size:1rem; } #phone { width:62px; height:62px; } }
+@media (max-height:480px) { .words { height:104px; } .credit { display:none; } [data-state=editing] .words { height:auto; } [data-state=editing] .buttons { display:none; } #phone { width:56px; height:56px; } .panel { gap:8px; padding-top:10px; } }
+@media (prefers-reduced-motion:reduce) { .stage::before, #phone, #phone svg { transition:none; } header i { animation:none !important; } }

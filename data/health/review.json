@@ -1,0 +1,202 @@
+[
+ {
+  "passage": "endometriosis-fr-645aafa3",
+  "question": "Est-ce qu'on peut guérir définitivement l'endométriose avec des médicaments ?"
+ },
+ {
+  "passage": "osteoarthritis-fr-16eedbcc",
+  "question": "Quels sont les principaux facteurs de risque pour développer de l'arthrose ?"
+ },
+ {
+  "passage": "epilepsy-fr-00b4aa53",
+  "question": "Quels sont les signes physiques et mentaux que je pourrais voir chez quelqu'un qui a une crise d'épilepsie ?"
+ },
+ {
+  "passage": "breast-cancer-fr-f3f2a2fc",
+  "question": "Est-ce que le cancer du sein touche les jeunes filles ou seulement les personnes âgées ?"
+ },
+ {
+  "passage": "antimicrobial-resistance-fr-a6bef3e3",
+  "question": "Qui sont les personnes les plus à risque de contracter une infection fongique grave ?"
+ },
+ {
+  "passage": "hepatitis-a-fr-baeaeb08",
+  "question": "Comment puis-je éviter d'avoir l'hépatite A ?"
+ },
+ {
+  "passage": "chronic-obstructive-pulmonary-disease-(copd)-fr-e4465f35",
+  "question": "Quels sont les vaccins essentiels que je dois absolument prendre pour me protéger des infections pulmonaires ?"
+ },
+ {
+  "passage": "diarrhoeal-disease-fr-58a4cfb3",
+  "question": "Je suis maman et mon bébé a des selles liquides depuis deux jours, est-ce que je dois lui donner du lait ?"
+ },
+ {
+  "passage": "coronavirus-disease-(covid-19)-fr-6a65fd4b",
+  "question": "Est-ce qu'il faut toujours prendre des médicaments pour avoir la COVID-19 ?"
+ },
+ {
+  "passage": "mental-disorders-fr-c897c31c",
+  "question": "Quels sont les principaux symptômes de la schizophrénie et existe-t-il des traitements efficaces ?"
+ },
+ {
+  "passage": "rabies-fr-03c3da01",
+  "question": "Si je suis en Amérique du Sud et que je me fais mordre par un animal sauvage, quel est le risque de rage ?"
+ },
+ {
+  "passage": "pneumonia-fr-0dbcf0b3",
+  "question": "Quels sont les différents modes de transmission de la pneumonie ?"
+ },
+ {
+  "passage": "bipolar-disorder-fr-f0a3fe58",
+  "question": "Combien de temps dois-je continuer mon traitement si j'ai eu plusieurs crises ?"
+ },
+ {
+  "passage": "rheumatoid-arthritis-fr-004f48c7",
+  "question": "Est-ce que la polyarthrite rhumatoïde se guérit complètement ?"
+ },
+ {
+  "passage": "hepatitis-a-fr-ae58af08",
+  "question": "Comment peut-on attraper l'hépatite A au quotidien ?"
+ },
+ {
+  "passage": "oral-health-fr-a6f9d928",
+  "question": "Quels sont les principaux facteurs que je peux changer pour éviter d'avoir des problèmes de dents ?"
+ },
+ {
+  "passage": "mental-disorders-fr-7d442f7e",
+  "question": "Comment se manifeste concrètement le trouble du déficit de l'attention ?"
+ },
+ {
+  "passage": "osteoarthritis-en-2076b903",
+  "question": "How does osteoarthritis typically progress over time?"
+ },
+ {
+  "passage": "menopause-en-648a7647",
+  "question": "What are some common symptoms that might happen during menopause?"
+ },
+ {
+  "passage": "multiple-sclerosis-en-22e35307",
+  "question": "What specific medical procedures can help support a diagnosis of multiple sclerosis?"
+ },
+ {
+  "passage": "bipolar-disorder-en-e2dadf45",
+  "question": "What kind of treatment do people with bipolar disorder need?"
+ },
+ {
+  "passage": "kidney-disease-en-e6830031",
+  "question": "How do doctors confirm if someone has chronic kidney disease?"
+ },
+ {
+  "passage": "malaria-en-2957a4a6",
+  "question": "What different types of preventive chemotherapy exist?"
+ },
+ {
+  "passage": "osteoarthritis-en-c1eb7271",
+  "question": "What are some common things that can cause osteoarthritis?"
+ },
+ {
+  "passage": "diarrhoeal-disease-en-96abd956",
+  "question": "What are the main dangers of having diarrhea and how do I know if it is getting worse?"
+ },
+ {
+  "passage": "tobacco-en-e1e960cc",
+  "question": "I heard about a plan called MPOWER to stop people from smoking. What exactly does it involve?"
+ },
+ {
+  "passage": "influenza-(seasonal)-en-93ca5722",
+  "question": "How long does it take for flu symptoms to start after I get infected?"
+ },
+ {
+  "passage": "physical-activity-en-cbf6d550",
+  "question": "I'm an adult with a chronic condition and I want to know if there are any rules about how much exercise I need to do."
+ },
+ {
+  "passage": "polycystic-ovary-syndrome-en-3d2b5e34",
+  "question": "What specific symptoms or test results count as PCOS?"
+ },
+ {
+  "passage": "hiv-aids-en-3c383611",
+  "question": "What happens to the body as HIV progresses without treatment?"
+ },
+ {
+  "passage": "schizophrenia-en-51933b4d",
+  "question": "What does it mean when someone with schizophrenia has experiences of influence or control?"
+ },
+ {
+  "passage": "snakebite-envenoming-en-5feffe23",
+  "question": "What kind of serious health problems can a snake bite cause?"
+ },
+ {
+  "passage": "hiv-aids-en-3c383611",
+  "question": "What are the early symptoms of HIV that might look like a flu?"
+ },
+ {
+  "passage": "stroke-en-675aac66",
+  "question": "I heard that stroke can cause long-term problems too. What does that include?"
+ },
+ {
+  "passage": "multiple-sclerosis-ar-47efaf23",
+  "question": "ما هي بعض الأعراض الشائعة التي قد يعاني منها شخص مصاب بالتصلب المتعدد؟"
+ },
+ {
+  "passage": "dementia-ar-56103926",
+  "question": "هل يوجد دواء شافي للخرف؟"
+ },
+ {
+  "passage": "healthy-diet-ar-142e36d0",
+  "question": "هل يمكنني تناول عصير الفاكهة كل يوم؟"
+ },
+ {
+  "passage": "lung-cancer-ar-51648d19",
+  "question": "كيف يتم تحديد خطة العلاج المناسبة لشخص مصاب بسرطان الرئة في المرحلة المتقدمة؟"
+ },
+ {
+  "passage": "measles-ar-7ec8c4eb",
+  "question": "كيف ينتشر مرض الحصبة وما مدى بقاء الفيروس معدياً؟"
+ },
+ {
+  "passage": "low-back-pain-ar-81e547a6",
+  "question": "ما هي التدخلات التي تُفضل في حالات آلام أسفل الظهر؟"
+ },
+ {
+  "passage": "polycystic-ovary-syndrome-ar-2970def0",
+  "question": "كيف يعرف الأطباء أن المرأة مصابة بمتلازمة المبيض المتعدد الكيسات؟"
+ },
+ {
+  "passage": "tetanus-ar-ac4a3f22",
+  "question": "كم عدد الأطفال الذين يموتون سنوياً بسبب التيتانوس الوليدي، وماذا حدث مقارنة بالماضي؟"
+ },
+ {
+  "passage": "cervical-cancer-ar-e87118db",
+  "question": "كم يستغرق الأمر عادةً لتحويل الخلايا غير الطبيعية إلى سرطان عنق الرحم؟"
+ },
+ {
+  "passage": "hepatitis-a-ar-f3a57caa",
+  "question": "ما الفرق بين تشخيص التهاب الكبد A وتشخيص غيره من أنواع التهاب الكبد الفيروسي؟"
+ },
+ {
+  "passage": "dementia-ar-420cf1b9",
+  "question": "أنا أقدم رعاية لشخص مصاب بالخرف وأشعر بالإرهاق، ما الذي يجب أن أفعله؟"
+ },
+ {
+  "passage": "tetanus-ar-c59f1802",
+  "question": "كم الوقت الذي يستغرقه ظهور أعراض التيتانوس بعد الإصابة؟"
+ },
+ {
+  "passage": "anaemia-ar-c1d59771",
+  "question": "هل يمكن أن تكون الدورة الشهرية أو الحمل سببين لفقر الدم؟"
+ },
+ {
+  "passage": "pneumonia-ar-dfeb923f",
+  "question": "ما هي الأسباب الأكثر شيوعاً للإصابة بالالتهاب الرئوي عند الأطفال؟"
+ },
+ {
+  "passage": "rabies-ar-5e3f731a",
+  "question": "كيف يتم تأكيد الإصابة بعدوى داء الكلب؟"
+ },
+ {
+  "passage": "diarrhoeal-disease-ar-e1505397",
+  "question": "ما هي أفضل طريقة للوقاية من مرض الإسهال؟"
+ }
+]

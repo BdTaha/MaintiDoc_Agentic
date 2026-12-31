@@ -1,0 +1,30 @@
+{
+  "with_passage/base": {
+    "questions": 152,
+    "word_overlap": 0.419,
+    "right_language": 1.0,
+    "average_words": 49.8,
+    "lists_or_markdown": 0
+  },
+  "with_passage/fine_tuned": {
+    "questions": 152,
+    "word_overlap": 0.6,
+    "right_language": 1.0,
+    "average_words": 29.8,
+    "lists_or_markdown": 0
+  },
+  "without_passage/base": {
+    "questions": 152,
+    "word_overlap": 0.221,
+    "right_language": 1.0,
+    "average_words": 63.4,
+    "lists_or_markdown": 0
+  },
+  "without_passage/fine_tuned": {
+    "questions": 152,
+    "word_overlap": 0.23,
+    "right_language": 0.993,
+    "average_words": 30.6,
+    "lists_or_markdown": 0
+  }
+}
